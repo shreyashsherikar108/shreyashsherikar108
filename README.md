@@ -8,7 +8,7 @@
 - 🌱 I’m currently doing **MCA**
 
 
-- 📫 How to reach me **yashsherikar1821@gmail.com**
+- 📫 How to reach me **shreyashsherikar108@gmail.com**
 
 
 <h3 align="left">Connect with me:</h3>
